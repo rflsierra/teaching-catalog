@@ -1,7 +1,7 @@
 # Rafael Sierra · Teaching Topics / Temas docentes
 
-Sixteen teaching themes in strategic political governance and applied artificial intelligence, 2014–2026.
-Dieciséis temas docentes en gobernanza política estratégica e inteligencia artificial aplicada, 2014–2026.
+Fifteen teaching themes in strategic political governance and applied artificial intelligence, 2014–2026.
+Quince temas docentes en gobernanza política estratégica e inteligencia artificial aplicada, 2014–2026.
 
 - Web page / Página web: https://rflsierra.github.io/teaching-catalog/
 - Short edition (EN): pdf/Rafael_Sierra_Topics_Short_v6_EN.pdf
